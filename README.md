@@ -1,1 +1,1 @@
-# schnetziomi5_Civ5-VP
+This repo will host all my projects related to Civ5/VP that aren't big enough to warrant individual repos.
